@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms privkyc_run_reentrancy_blocked
+#print axioms privkyc_run_underpaid_rejected
+#print axioms privkyc_run_zero_owner_rejected
+#print axioms privkyc_run_mint_preserves_cap
+#print axioms privkyc_run_mint_conserves_supply_diff
+end LeanVerify
